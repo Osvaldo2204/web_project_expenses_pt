@@ -82,7 +82,7 @@ function calculateLargestCategory() {
 
   return largestCategory;
 }
-
+// calcula o total das despesas.
 function addExpenseEntry(entry) {
   expenseEntries.push(entry);
   totalExpensesValue += entry[1];
